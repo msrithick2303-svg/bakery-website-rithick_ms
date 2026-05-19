@@ -5,30 +5,27 @@ loginForm.addEventListener("submit", async (e) => {
     e.preventDefault();
 
     const username = document.querySelector("#username").value;
+
     const password = document.querySelector("#password").value;
 
-    const response = await fetch('/login', {
+    const { data, error } = await supabaseClient
+        .from("users")
+        .select("*")
+        .eq("username", username)
+        .eq("password", password);
 
-        method: 'POST',
+    if(data.length > 0){
 
-        headers: {
-            'Content-Type': 'application/json'
-        },
+        localStorage.setItem("currentUser", username);
 
-        body: JSON.stringify({
-            username,
-            password
-        })
-    });
+        alert("Login Successful");
 
-    const data = await response.text();
+        window.location.href = "index.html";
 
-    alert(data);
+    } else {
 
-    if(data === "Login Successful"){
+        alert("Invalid Username or Password");
 
-        localStorage.setItem("username", username);
-
-        window.location.href = "shop.html";
     }
+
 });

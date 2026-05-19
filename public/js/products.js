@@ -1,9 +1,17 @@
 const productContainer = document.getElementById("product-container");
 
-// Load products from backend
-fetch("/products")
-.then(res => res.json())
-.then(products => {
+async function loadProducts() {
+
+    const { data: products, error } = await supabaseClient
+        .from("products")
+        .select("*");
+
+    if(error){
+
+        console.log(error);
+        return;
+
+    }
 
     displayProducts(products);
 
@@ -55,7 +63,11 @@ fetch("/products")
 
     }
 
-});
+}
+
+loadProducts();
+
+
 
 // DISPLAY PRODUCTS
 function displayProducts(products){
@@ -101,7 +113,7 @@ function displayProducts(products){
 }
 
 // ADD TO CART
-function addToCart(product){
+async function addToCart(product){
 
     let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
@@ -109,27 +121,24 @@ function addToCart(product){
 
     localStorage.setItem("cart", JSON.stringify(cart));
 
-    fetch("/add-to-cart", {
+    const { error } = await supabaseClient
+    .from("cart")
+    .insert([
 
-        method: "POST",
-
-        headers: {
-            "Content-Type": "application/json"
-        },
-
-        body: JSON.stringify({
-
-            username: "guest",
-
+        {
+            username: localStorage.getItem("currentUser"),
             product_name: product.name,
-
             price: product.price,
-
             quantity: 1
+        }
 
-        })
+    ]);
 
-    });
+if(error){
+
+    console.log(error);
+
+}
 
     alert(product.name + " added to cart");
 

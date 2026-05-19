@@ -5,23 +5,30 @@ registerForm.addEventListener("submit", async (e) => {
     e.preventDefault();
 
     const username = document.querySelector("#username").value;
+
     const password = document.querySelector("#password").value;
 
-    const response = await fetch('/register', {
+    const { error } = await supabaseClient
+        .from("users")
+        .insert([
 
-        method: 'POST',
+            {
+                username: username,
+                password: password
+            }
 
-        headers: {
-            'Content-Type': 'application/json'
-        },
+        ]);
 
-        body: JSON.stringify({
-            username,
-            password
-        })
-    });
+    if(error){
 
-    const data = await response.text();
+        alert("User already exists");
 
-    alert(data);
+    } else {
+
+        alert("Registration Successful");
+
+        window.location.href = "login.html";
+
+    }
+
 });

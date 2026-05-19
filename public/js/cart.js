@@ -186,33 +186,34 @@ function clearCart() {
 }
 
 async function checkout() {
-
-  const username = localStorage.getItem("username");
+  const username = localStorage.getItem("currentUser");
+  
 
   const total = getCartTotal();
 
-  const response = await fetch('/purchase', {
+  const { error } = await supabaseClient
+    .from("orders")
+    .insert([
 
-    method: 'POST',
+        {
+            username: localStorage.getItem("currentUser"),
+            total: total,
+            order_date: new Date().toLocaleString()
+        }
 
-    headers: {
-      'Content-Type': 'application/json'
-    },
+    ]);
 
-    body: JSON.stringify({
-      username,
-      total
-    })
-  });
+if(error){
 
-  const data = await response.text();
+    console.log(error);
 
-  alert(data);
+} else {
 
-  if(data === "Order Placed Successfully"){
+    alert("Order Placed Successfully");
 
     clearCart();
 
     window.location.href = "index.html";
-  }
+
+}
 }
