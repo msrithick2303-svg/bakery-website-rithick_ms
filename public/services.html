@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | BakeHouse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-icon">🍰</div>
+      <div>
+        <h2>BakeHouse Menu</h2>
+        <p>Premium bakery navigation</p>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+    </div>
+    <span class="sidebar-badge">Explore bakery details</span>
+    <div class="sidebar-menu">
+      <a class="sidebar-menu-item" href="index.html"><span class="icon">🏠</span>Home</a>
+      <a class="sidebar-menu-item" href="shop.html"><span class="icon">🔍</span>Search & Explore</a>
+      <a class="sidebar-menu-item" href="about.html"><span class="icon">🍞</span>About Us</a>
+      <a class="sidebar-menu-item" href="mission-vision.html"><span class="icon">⭐</span>Mission & Vision</a>
+      <a class="sidebar-menu-item" href="services.html"><span class="icon">🛎️</span>Our Services</a>
+      <a class="sidebar-menu-item" href="features.html"><span class="icon">✨</span>Key Features</a>
+      <a class="sidebar-menu-item" href="how-it-works.html"><span class="icon">⚙️</span>How It Works</a>
+      <a class="sidebar-menu-item" href="why-choose-us.html"><span class="icon">💝</span>Why Choose Us</a>
+      <a class="sidebar-menu-item" href="contact.html"><span class="icon">📞</span>Contact Us</a>
+      <a class="sidebar-menu-item" href="privacy.html"><span class="icon">🔒</span>Privacy Policy</a>
+      <a class="sidebar-menu-item" href="terms.html"><span class="icon">📝</span>Terms & Conditions</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html">BakeHouse</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div id="user-profile" class="user-profile"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section service-hero reveal">
+      <div class="container section-header">
+        <span>Our Services</span>
+        <h2>Bakery service magic you can feel</h2>
+      </div>
+      <div class="container service-hero-copy reveal fade-in-delay-1">
+        <p>From custom celebration cakes to morning fresh breads and same-day delivery, BakeHouse brings bakery excellence to every occasion. Experience thoughtful service built around quality, convenience, and comfort.</p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container section-header">
+        <span>What we offer</span>
+        <h2>Services crafted for every craving</h2>
+      </div>
+
+      <div class="container service-grid">
+        <article class="flip-card reveal fade-in-delay-1">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="feature-badge">Celebrations</span>
+              <h3>Custom Cakes</h3>
+              <p>Personalized designs for birthdays, weddings, and parties with flavors that delight every guest.</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Designed your way</h3>
+              <p>Choose sizes, frosting, and themes with our cake experts to craft a perfect centerpiece for your event.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip-card reveal fade-in-delay-2">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="feature-badge">Fresh Daily</span>
+              <h3>Morning Bakes</h3>
+              <p>Warm breads, croissants, pastries, and cookies baked fresh every morning for your day.</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Start your day right</h3>
+              <p>Enjoy the aroma of freshly baked goods with time-tested recipes and premium ingredients.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip-card reveal fade-in-delay-3">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="feature-badge">Easy Ordering</span>
+              <h3>Pickup & Delivery</h3>
+              <p>Order online, pick up from the store, or get fast local delivery on the same day.</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Convenience first</h3>
+              <p>Choose delivery windows, express pickup, or same-day service for celebrations or everyday cravings.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="flip-card reveal fade-in-delay-4">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="feature-badge">Seasonal</span>
+              <h3>Special Treats</h3>
+              <p>Seasonal menus, festive flavors, and dietary-friendly options crafted for every taste.</p>
+            </div>
+            <div class="flip-card-back">
+              <h3>Always something new</h3>
+              <p>Celebrate holidays and special moments with limited-edition pastries and thoughtful bakery bundles.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

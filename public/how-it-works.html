@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How It Works | BakeHouse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-icon">🍰</div>
+      <div>
+        <h2>BakeHouse Menu</h2>
+        <p>Premium bakery navigation</p>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+    </div>
+    <span class="sidebar-badge">Explore bakery details</span>
+    <div class="sidebar-menu">
+      <a class="sidebar-menu-item" href="index.html"><span class="icon">🏠</span>Home</a>
+      <a class="sidebar-menu-item" href="shop.html"><span class="icon">🔍</span>Search & Explore</a>
+      <a class="sidebar-menu-item" href="about.html"><span class="icon">🍞</span>About Us</a>
+      <a class="sidebar-menu-item" href="mission-vision.html"><span class="icon">⭐</span>Mission & Vision</a>
+      <a class="sidebar-menu-item" href="services.html"><span class="icon">🛎️</span>Our Services</a>
+      <a class="sidebar-menu-item" href="features.html"><span class="icon">✨</span>Key Features</a>
+      <a class="sidebar-menu-item" href="how-it-works.html"><span class="icon">⚙️</span>How It Works</a>
+      <a class="sidebar-menu-item" href="why-choose-us.html"><span class="icon">💝</span>Why Choose Us</a>
+      <a class="sidebar-menu-item" href="contact.html"><span class="icon">📞</span>Contact Us</a>
+      <a class="sidebar-menu-item" href="privacy.html"><span class="icon">🔒</span>Privacy Policy</a>
+      <a class="sidebar-menu-item" href="terms.html"><span class="icon">📝</span>Terms & Conditions</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html">BakeHouse</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div id="user-profile" class="user-profile"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section reveal how-it-works-section">
+      <div class="container section-header">
+        <span>How It Works</span>
+        <h2>Order in three simple steps</h2>
+      </div>
+      <div class="container flowchart">
+        <article class="flow-step">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="step-number">1</span>
+                <h3>Browse our bakery menu</h3>
+                <p>Explore cakes, pastries, cookies and more in a delicious, curated selection.</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Find your favorites</h3>
+                <p>Tap the card to discover tips for choosing the perfect order and seasonal specials.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="flow-step">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="step-number">2</span>
+                <h3>Add to cart & checkout</h3>
+                <p>Choose quantity, review your order, and complete payment in a few easy clicks.</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Fast, secure checkout</h3>
+                <p>Use our smooth cart experience to edit orders and confirm a delivery or pickup time.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="flow-step">
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="step-number">3</span>
+                <h3>Enjoy fresh delivery</h3>
+                <p>Get warm, freshly baked treats delivered to your door or ready for pickup.</p>
+              </div>
+              <div class="flip-card-back">
+                <h3>Delight in every bite</h3>
+                <p>Freshness guaranteed: enjoy bakery quality with every order from BakeHouse.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

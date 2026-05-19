@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | BakeHouse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-icon">🍰</div>
+      <div>
+        <h2>BakeHouse Menu</h2>
+        <p>Premium bakery navigation</p>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+    </div>
+    <span class="sidebar-badge">Explore bakery details</span>
+    <div class="sidebar-menu">
+      <a class="sidebar-menu-item" href="index.html"><span class="icon">🏠</span>Home</a>
+      <a class="sidebar-menu-item" href="shop.html"><span class="icon">🔍</span>Search & Explore</a>
+      <a class="sidebar-menu-item" href="about.html"><span class="icon">🍞</span>About Us</a>
+      <a class="sidebar-menu-item" href="mission-vision.html"><span class="icon">⭐</span>Mission & Vision</a>
+      <a class="sidebar-menu-item" href="services.html"><span class="icon">🛎️</span>Our Services</a>
+      <a class="sidebar-menu-item" href="features.html"><span class="icon">✨</span>Key Features</a>
+      <a class="sidebar-menu-item" href="how-it-works.html"><span class="icon">⚙️</span>How It Works</a>
+      <a class="sidebar-menu-item" href="why-choose-us.html"><span class="icon">💝</span>Why Choose Us</a>
+      <a class="sidebar-menu-item" href="contact.html"><span class="icon">📞</span>Contact Us</a>
+      <a class="sidebar-menu-item" href="privacy.html"><span class="icon">🔒</span>Privacy Policy</a>
+      <a class="sidebar-menu-item" href="terms.html"><span class="icon">📝</span>Terms & Conditions</a>
+    </div>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html">BakeHouse</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div id="user-profile" class="user-profile"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section contact-hero reveal">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">Contact Us</span>
+          <h1>Talk to our bakery team for orders, custom cakes, and event support</h1>
+          <p>Whether you need a last-minute delivery, a custom celebration cake, or help with your order, our friendly BakeHouse team is just a message away.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contactForm">Send a Message</a>
+            <a class="btn btn-secondary" href="#contact-info">View Support</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="contact-visual-card">
+            <span class="eyebrow">Bakery Support</span>
+            <h3>Fresh answers with a warm smile</h3>
+            <p>Get help with orders, delivery details, catering services, and custom treat requests from our devoted team.</p>
+          </div>
+          <div class="contact-card contact-card-small">
+            <h3>Phone</h3>
+            <p>987654321</p>
+          </div>
+          <div class="contact-card contact-card-small">
+            <h3>Email</h3>
+            <p>hello@bakehouse.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container contact-content-grid">
+        <div class="contact-details" id="contact-info">
+          <div class="section-header">
+            <span>Support made simple</span>
+            <h2>Choose the best way to reach us</h2>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <h3>Order Help</h3>
+              <p>Need to update your order, check delivery status, or modify items? We make it easy and fast.</p>
+            </div>
+            <div class="contact-card">
+              <h3>Custom Cakes</h3>
+              <p>Planning a celebration? Share your ideas and we’ll build the perfect cake, cookies, or dessert table.</p>
+            </div>
+            <div class="contact-card">
+              <h3>Wholesale & Events</h3>
+              <p>From office orders to weddings, our bakery partners with you for reliable catering and event treats.</p>
+            </div>
+          </div>
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8354345087496!2d144.9630577158715!3d-37.81627927975101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f1f3d7%3A0xee8b0a8f9df17f5f!2sFederation%20Square!5e0!3m2!1sen!2sus!4v1678406452747!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Bakery location map"></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form-panel">
+          <div class="form-card">
+            <div class="section-header">
+              <span>Send a message</span>
+              <h2>We’re ready to hear from you</h2>
+            </div>
+            <form id="contactForm" class="contact-form">
+              <div class="form-row">
+                <label for="name">Name</label>
+                <input id="name" name="name" class="contact-input" type="text" placeholder="Your name" />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input id="email" name="email" class="contact-input" type="email" placeholder="you@example.com" />
+              </div>
+              <div class="form-row">
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" class="contact-input" type="text" placeholder="Order, event, or question" />
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" class="contact-textarea" placeholder="Share your order details or ask a question..."></textarea>
+              </div>
+              <button class="btn btn-primary contact-submit" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container section-header">
+        <span>Instant help</span>
+        <h2>Contact channels designed for fast responses</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Live chat</h3>
+          <p>Quick answers from our team for simple questions and order checks during bakery hours.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Visit the bakery</h3>
+          <p>Drop in to pick up fresh goods, talk with our bakers, or get help planning your custom delivery.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Follow us</h3>
+          <p>Stay inspired with new flavors, seasonal offers, and behind-the-scenes bakery stories.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

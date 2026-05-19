@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakery Ecommerce | Freshly Baked Happiness Delivered</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-icon">🍰</div>
+      <div>
+        <h2>BakeHouse Menu</h2>
+        <p>Premium bakery navigation</p>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">×</button>
+    </div>
+    <span class="sidebar-badge">Explore bakery details</span>
+    <div class="sidebar-menu">
+      <a class="sidebar-menu-item" href="index.html"><span class="icon">🏠</span>Home</a>
+      <a class="sidebar-menu-item" href="shop.html"><span class="icon">🔍</span>Search & Explore</a>
+      <a class="sidebar-menu-item" href="about.html"><span class="icon">🍞</span>About Us</a>
+      <a class="sidebar-menu-item" href="mission-vision.html"><span class="icon">⭐</span>Mission & Vision</a>
+      <a class="sidebar-menu-item" href="services.html"><span class="icon">🛎️</span>Our Services</a>
+      <a class="sidebar-menu-item" href="features.html"><span class="icon">✨</span>Key Features</a>
+      <a class="sidebar-menu-item" href="how-it-works.html"><span class="icon">⚙️</span>How It Works</a>
+      <a class="sidebar-menu-item" href="why-choose-us.html"><span class="icon">💝</span>Why Choose Us</a>
+      <a class="sidebar-menu-item" href="contact.html"><span class="icon">📞</span>Contact Us</a>
+      <a class="sidebar-menu-item" href="privacy.html"><span class="icon">🔒</span>Privacy Policy</a>
+      <a class="sidebar-menu-item" href="terms.html"><span class="icon">📝</span>Terms & Conditions</a>
+    </div>
+  </aside>
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <a class="brand" href="index.html">BakeHouse</a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div id="user-profile" class="user-profile"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to BakeHouse</p>
+          <h1>Freshly Baked Happiness Delivered </h1>
+          <p>Discover delicious cakes, pastries, cookies, and custom creations baked daily with love.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured">Order Now</a>
+            <a class="btn btn-secondary" href="#categories">View Menu</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="Images\aboutusimg.jpg" alt="Fresh cake on display" />
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section featured-section reveal">
+      <div class="container section-header">
+        <span>Featured Products</span>
+        <h2>Top bakery favorites</h2>
+      </div>
+      <div class="container search-container">
+        <input type="text" id="search-featured" class="search-bar" placeholder="🔍 Search products..." />
+      </div>
+      <div class="grid product-grid" id="featured-products">
+        <!-- Cakes -->
+        <article class="product-card" data-category="cakes" data-name="Chocolate Cake">
+          <img src="Images\Chocolate Cake.jpg" alt="Chocolate Cake" />
+          <div class="product-info">
+            <h3>Chocolate Cake</h3>
+            <p class="product-category">🎂 Cakes</p>
+            <span class="price">₹350</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="101" data-name="Chocolate Cake" data-price="350">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="cakes" data-name="Black Forest Cake">
+          <img src="Images\Black Forest Cake.jpg" alt="Black Forest Cake" />
+          <div class="product-info">
+            <h3>Black Forest Cake</h3>
+            <p class="product-category">🎂 Cakes</p>
+            <span class="price">₹450</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="102" data-name="Black Forest Cake" data-price="450">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Sweets -->
+        <article class="product-card" data-category="sweets" data-name="Jalebi">
+          <img src="Images/Jalebi.jpg" alt="Jalebi" />
+          <div class="product-info">
+            <h3>Jalebi</h3>
+            <p class="product-category">🍬 Sweets</p>
+            <span class="price">₹180</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="202" data-name="Jalebi" data-price="180">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="sweets" data-name="Laddu">
+          <img src="Images\Laddu.jpg" alt="Laddu" />
+          <div class="product-info">
+            <h3>Laddu</h3>
+            <p class="product-category">🍬 Sweets</p>
+            <span class="price">₹150</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="201" data-name="Laddu" data-price="150">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Pastries -->
+        <article class="product-card" data-category="pastries" data-name="Chocolate Pastry">
+          <img src="Images\Chocolate Pastry.jpg" alt="Chocolate Pastry" />
+          <div class="product-info">
+            <h3>Chocolate Pastry</h3>
+            <p class="product-category">🧁 Pastries</p>
+            <span class="price">₹120</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="301" data-name="Chocolate Pastry" data-price="120">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="pastries" data-name="Strawberry Pastry">
+          <img src="Images\Strawberry Pastry.jpg" alt="Strawberry Pastry" />
+          <div class="product-info">
+            <h3>Strawberry Pastry</h3>
+            <p class="product-category">🧁 Pastries</p>
+            <span class="price">₹140</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="302" data-name="Strawberry Pastry" data-price="140">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Drinks -->
+        <article class="product-card" data-category="drinks" data-name="Cold Coffee">
+          <img src="Images\Cold Coffee.jpg" alt="Cold Coffee" />
+          <div class="product-info">
+            <h3>Cold Coffee</h3>
+            <p class="product-category">🥤 Drinks</p>
+            <span class="price">₹100</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="411" data-name="Cold Coffee" data-price="100">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="drinks" data-name="Chocolate Milkshake">
+          <img src="Images\Chocolate Milkshake.jpg" alt="Chocolate Milkshake" />
+          <div class="product-info">
+            <h3>Milkshake (Chocolate)</h3>
+            <p class="product-category">🥤 Drinks</p>
+            <span class="price">₹120</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="408" data-name="Chocolate Milkshake" data-price="120">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Biscuits -->
+        <article class="product-card" data-category="biscuits" data-name="Butter Cookies">
+          <img src="Images\Butter Cookies.jpg" alt="Butter Cookies" />
+          <div class="product-info">
+            <h3>Butter Cookies</h3>
+            <p class="product-category">🍪 Biscuits</p>
+            <span class="price">₹120</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="701" data-name="Butter Cookies" data-price="120">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="biscuits" data-name="Chocolate Chip Cookies">
+          <img src="Images\Chocolate Chip Cookies.jpg" alt="Chocolate Chip Cookies" />
+          <div class="product-info">
+            <h3>Chocolate Chip Cookies</h3>
+            <p class="product-category">🍪 Biscuits</p>
+            <span class="price">₹140</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="702" data-name="Chocolate Chip Cookies" data-price="140">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Breads -->
+        <article class="product-card" data-category="breads" data-name="White Bread">
+          <img src="Images\White Bread.jpg" alt="White Bread" />
+          <div class="product-info">
+            <h3>White Bread</h3>
+            <p class="product-category">🍞 Breads</p>
+            <span class="price">₹60</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="801" data-name="White Bread" data-price="60">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="breads" data-name="Garlic Bread">
+          <img src="Images\Garlic Bread.jpg" alt="Garlic Bread" />
+          <div class="product-info">
+            <h3>Garlic Bread</h3>
+            <p class="product-category">🍞 Breads</p>
+            <span class="price">₹100</span>
+            <button class="btn btn-add-cart add-to-cart-btn" data-product-id="806" data-name="Garlic Bread" data-price="100">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="categories" class="section categories-section reveal">
+      <div class="container section-header">
+        <span>Categories</span>
+        <h2>What would you love today?</h2>
+      </div>
+      <div class="grid category-grid">
+        <div class="category-card">
+          <h3>Cakes</h3>
+          <p>Birthday, wedding, anniversary and more.</p>
+        </div>
+        <div class="category-card">
+          <h3>Pastries</h3>
+          <p>Flaky croissants, danishes and morning treats.</p>
+        </div>
+        <div class="category-card">
+          <h3>Cookies</h3>
+          <p>Classic chocolate chip, oatmeal, and seasonal spice.</p>
+        </div>
+        <div class="category-card">
+          <h3>Custom Orders</h3>
+          <p>Create a tailored dessert for any celebration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews-section reveal">
+      <div class="container section-header">
+        <span>Customer Reviews</span>
+        <h2>Happy customers say it best</h2>
+      </div>
+      <div class="grid review-grid">
+        <article class="review-card">
+          <p>"The cake was stunning and tasted even better. Delivery was on time and the packaging was beautiful."</p>
+          <strong>— Maya R.</strong>
+        </article>
+        <article class="review-card">
+          <p>"My guests couldn't stop talking about the pastries. Fresh, flaky, and perfectly sweet."</p>
+          <strong>— Aaron K.</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="location" class="section location-section reveal">
+      <div class="container location-grid">
+        <div>
+          <span>Location</span>
+          <h2>Visit our bakery</h2>
+          <p>123 Sweet Street, Flavor Town, CA 90210</p>
+          <p>Open daily from 7am to 8pm.</p>
+        </div>
+        <div class="map-frame">
+          <iframe src="https://www.google.com/maps?q=123+Sweet+Street+Flavor+Town+CA&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section reveal">
+      <div class="container section-header">
+        <span>Contact Quick Info</span>
+        <h2>Reach out for orders and questions</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Phone</h3>
+          <p>987654321</p>
+        </div>
+        <div class="contact-card">
+          <h3>Email</h3>
+          <p>hello@bakehouse.com</p>
+        </div>
+        <div class="contact-card">
+          <h3>Hours</h3>
+          <p>Mon - Sun, 7AM - 8PM</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 BakeHouse Bakery. Freshly Baked Happiness Delivered.</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
